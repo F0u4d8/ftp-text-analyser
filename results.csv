@@ -1,0 +1,13 @@
+metric,value
+characters_with_spaces,693
+characters_without_spaces,592
+total_words,103
+unique_words,75
+total_sentences,5
+avg_word_length,5.504854368932039
+avg_sentence_length,20.6
+top_10_words,"[('the', 6), ('that', 5), ('intelligence', 4), ('its', 4), ('as', 3), ('and', 3), ('artificial', 2), ('ai', 2), ('is', 2), ('by', 2)]"
+type_token_ratio,0.7281553398058253
+vocabulary_richness,72.81553398058253
+verb_analysis,"{'present_tense': 3, 'past_tense': 0, 'future_tense': 1}"
+reading_time_minutes,0.515

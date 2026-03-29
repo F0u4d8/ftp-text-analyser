@@ -1,0 +1,38 @@
+{
+    "text": "hello hoe are you ",
+    "analysis": {
+        "characters_with_spaces": 18,
+        "characters_without_spaces": 14,
+        "total_words": 4,
+        "unique_words": 4,
+        "total_sentences": 1,
+        "avg_word_length": 3.5,
+        "avg_sentence_length": 4.0,
+        "top_10_words": [
+            [
+                "hello",
+                1
+            ],
+            [
+                "hoe",
+                1
+            ],
+            [
+                "are",
+                1
+            ],
+            [
+                "you",
+                1
+            ]
+        ],
+        "type_token_ratio": 1.0,
+        "vocabulary_richness": 100.0,
+        "verb_analysis": {
+            "present_tense": 1,
+            "past_tense": 0,
+            "future_tense": 0
+        },
+        "reading_time_minutes": 0.02
+    }
+}
